@@ -68,14 +68,14 @@ export function BookList() {
                 <div className="grid gap-4 sm:grid-cols-2">
                     {books.map(book => (
                         <Card key={book.id}>
-                            <Card.Header className="flex items-start justify-between">
-                                <div className="min-w-0 flex-1">
+                            <Card.Header className="flex flex-row items-start justify-between">
+                                <div className="flex-1">
                                     <Card.Title>{book.title}</Card.Title>
                                     {book.description && (
                                         <Card.Description className="line-clamp-2">{book.description}</Card.Description>
                                     )}
                                 </div>
-                                <div className="ml-3 flex shrink-0 gap-1">
+                                <div className="flex shrink-0 gap-1">
                                     <Tooltip>
                                         <Tooltip.Trigger>
                                             <Button
